@@ -1,0 +1,8 @@
+.root{
+  background: linear-gradient(to right,blue,white);
+  width:100vw;
+  height:100vh;
+  position: fixed;
+ text-align:center;
+ box-sizing:border-box;
+}

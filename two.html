@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+            <meta charset="utf-8">
+            <meta name="viewport" content="device=device-width,initial-scale=1.0">
+            <meta nmae="auther"content="suri">
+            <style>
+                .{
+                }
+            </style> 
+            <body>
+                <h1 id="heading">to do list</h1>
+                <div class="subheading">
+                <h2 style="color:red;">iam learning</h2>
+                <button id="button">click me</button>
+                    </div>
+                    <script>
+                const btn=document.getElementById("button");
+                const learn = document.getElementByClassName("learning");
+                btn.addEventlistner("click",function(){
+                    learn.style.color="black";
+                    alert("color changed")
+                    learn[0].textContent="my name is suri"
+                    learn[0].style.color ="blue"
+                                })
+                </script>
+            </body>
+    </head>
+</html>

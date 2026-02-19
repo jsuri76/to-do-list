@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+    <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="device=device-width,initial-1.0">
+        <meta name="author"content="SURI">
+        <meta name="description" content="event handling">
+        <meta name="keywords"cotent="javaScript,HTML,CSS">
+        <title>DOM manipulation</title>
+        <style>
+            *{
+                text-align:center; 
+            }
+        </style>
+        <script>
+            console.log("Started learning");
+        </script>
+        </head>
+        <body>
+            <h1 id="heading">TO DO LIST</h1>
+            <div class="sub-heading">
+                <p style="color:red"class="learning">Iam learning</p>
+                <h3 class="learning">New heading</h3>
+                <h3 id="h3h">Other heading</h3>
+                <button id ="button">click me</button>
+            </div>
+            <ul id =list>
+                <li>Orange</li>
+                <li>mango</li>
+                <li>grappes</li>
+                <li>kiwi</li>
+            </ul>
+            <button id="create">Create a new item</button>
+            <h3 id="clicking">clicked<span>0</span>times</h3>
+            <script>
+                const btn=document.getElementById("button");
+                const learn=document.querySelectorAll(".learning");
+                const other=document.getElementById("h3h");
+            console.log(lear[0]);
+            btn.addEventListener("click",()=>{
+                learn[0].style.color="black";
+                learn[0].innerHTML="My<b>name</b><u>is J.SURI</u>";
+                learn[0].style.fontSize="35px";
+            });
+                other.addEventListener("mouseover",()=>{
+                    other.style.fontSize="35px";
+                });
+                other.addEventListener("mouseout",()=>{
+                    other.style.fontSize="24px";
+                });
+            </script>
+            <script>
+                const list =document.getElementById("list");
+                const btn1 =document.getElementById("create");
+                btn1.addEventListener("click",()=>{
+                const item =document.createElement("li");
+            item.textContent="new content";
+            list.appendChild(item);
+                });
+            </script>
+            <script>
+                let count=0
+                const txt =document.getElementById("clicking");
+            const btn2 =document.getElementById("btnclick");
+            btn2.addEventListener("click",()=>{
+                count++;
+                console.log("clicked button")
+                txt.innerHTML=clicked${count} times;
+            })
+            </script> 
+        </body>
+     </html>
